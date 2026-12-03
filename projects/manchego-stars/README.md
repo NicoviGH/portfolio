@@ -1,7 +1,5 @@
 # Manchego Stars – Product Narrative
 
-![Manchego Stars box art](images/box-art.jpg)
-
 ## The Problem
 
 People engage in role-playing with their communities for the same reason they engage in theater, improv, and creative writing: to inhabit someone else's skin for a few hours. A shy accountant becomes a silver-tongued bard. A stressed-out nurse becomes a guardian standing between her friends and a god. The table becomes a stage, the dice add stakes, and for a few hours the real world recedes. That release, that freedom to perform and create and surprise each other, is why millions of people play.
