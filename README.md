@@ -10,4 +10,4 @@
 
 A private, non-commercial ROM hack of *Fire Emblem: The Sacred Stones* that turns a *Rime of the Frostmaiden* D&D campaign my friends and I played into a tactics game we can replay. Built with AI coding agents since May 2026.
 
-[Explore the wiki](https://nicovigh.github.io/manchego-stars/) · Write-ups coming to `projects/manchego-stars/`
+[Explore the wiki](https://nicovigh.github.io/manchego-stars/) · [Product narrative](projects/manchego-stars/README.md)
