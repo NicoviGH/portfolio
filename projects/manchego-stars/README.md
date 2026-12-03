@@ -1,4 +1,4 @@
-# Manchego Stars – Product Narrative
+# Manchego Stars
 
 ## The Problem
 
