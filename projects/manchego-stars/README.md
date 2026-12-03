@@ -104,7 +104,7 @@ My synthetic players are bots that play the actual game in an emulator. My first
 
 *Each finished chapter measured against its counterpart in the original game.*
 
-The bot clears each original chapter first, so the original game became the baseline for an eval of my designs and character choices, and I was able to confidently make the game my own. See **Agent Harness** and **Synthetic Playtesting**.
+The bot clears each original chapter first, so the original game became the baseline for an eval of my designs and character choices, and I was able to confidently make the game my own. See **Synthetic Playtesting**.
 
 ## Stack
 
