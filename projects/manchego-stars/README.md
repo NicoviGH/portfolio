@@ -90,7 +90,7 @@ Finally, I built a dialogue skill to bring it all together. For every scene, the
 
 *Two lines on screen at a time, in each character's own voice.*
 
-It's really an eval for something with no right answer. The voice bibles and the original script tell the agent what good looks like, the checks catch anything that won't fit on screen, and I make the final call on every line. And every time a draft missed, I turned the mistake into a new rule, like banning cheesy dialogue or AI mannerisms. Now when my friends play, they hear their character. See **Voice Bible**.
+It's really an eval for something with no right answer. The voice bibles and the original script tell the agent what good looks like, the checks catch anything that won't fit on screen, and I make the final call on every line. And every time a draft missed, I turned the mistake into a new rule, like banning cheesy dialogue or AI mannerisms. Now when my friends play, they hear their character.
 
 ### Trust, but Verify
 
