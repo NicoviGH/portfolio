@@ -2,7 +2,7 @@
 
 **Product manager for AI agents and developer experience.** I lead Forecast at Capital One, a shift-left security and compliance scanning platform used by 12,000+ engineers and their AI agents to ensure compliant code at commit time. Outside of work, I take on projects that push my skills with emerging technology and double as a creative outlet.
 
-[Website](https://nvivas.web.app) · [LinkedIn](https://www.linkedin.com/in/nicolasvivas94/) · [Manchego Stars wiki](https://nicovigh.github.io/manchego-stars/)
+[Website](https://nvivas.web.app) · [LinkedIn](https://www.linkedin.com/in/nicolasvivas94/) · [Manchego Stars wiki](https://manchegostarswiki.web.app/)
 
 ---
 
@@ -12,4 +12,4 @@ When a D&D campaign ends, the character sheets go in a drawer and the story live
 
 Built solo with Claude Code since May 2026, with over 50 quality checks and 3,000+ automated tests guarding every commit.
 
-**[Explore the wiki](https://nicovigh.github.io/manchego-stars/)** · [Full project details](projects/manchego-stars/)
+**[Explore the wiki](https://manchegostarswiki.web.app/)** · [Full project details](projects/manchego-stars/)

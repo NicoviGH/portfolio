@@ -123,7 +123,7 @@ The bot clears each original chapter first, so the original game became the base
 
 | Resource | URL |
 | --- | --- |
-| Wiki | [nicovigh.github.io/manchego-stars](https://nicovigh.github.io/manchego-stars/) |
+| Wiki | [manchegostarswiki.web.app](https://manchegostarswiki.web.app/) |
 | "What Steve Jobs really meant when he said 'Good artists copy; great artists steal'" (Dan Farber, CNET, 2014) | [cnet.com/tech/tech-industry/what-steve-jobs-really-meant-when-he-said-good-artists-copy-great-artists-steal](https://www.cnet.com/tech/tech-industry/what-steve-jobs-really-meant-when-he-said-good-artists-copy-great-artists-steal/) |
 | Fire Emblem: The Sacred Stones decompilation (FireEmblemUniverse) | [github.com/FireEmblemUniverse/fireemblem8u](https://github.com/FireEmblemUniverse/fireemblem8u) |
 | FE Repo, the community's graphics repository | [github.com/Klokinator/FE-Repo](https://github.com/Klokinator/FE-Repo) |
